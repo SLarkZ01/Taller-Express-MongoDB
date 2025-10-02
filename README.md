@@ -1,6 +1,6 @@
 # 🎬 Demo Películas - Documentación de la API
 
-Bienvenido/a al proyecto Demo Películas. Este README documenta de forma simple las APIs disponibles, cómo ejecutar el proyecto y ejemplos de uso. Está en español y con emojis para hacerlo más visual. ✨
+Bienvenido/a al proyecto Demo Películas. Este README documenta de forma simple las APIs disponibles, cómo ejecutar el proyecto y ejemplos de uso. ✨
 
 ---
 
