@@ -4,12 +4,12 @@ var express = require('express');
 var ProyectController = require('../controllers/proyect');
 
 var router = express.Router();
-// Movies endpoints
-router.get('/movies', ProyectController.getMovies);
-router.get('/movies/:id', ProyectController.getMovie);
-router.post('/movies', ProyectController.createMovie);
-router.put('/movies/:id', ProyectController.updateMovie);
-router.delete('/movies/:id', ProyectController.deleteMovie);
+// Endpoints de películas (coinciden con los métodos del controlador)
+router.get('/peliculas', ProyectController.obtenerPeliculas);
+router.get('/peliculas/:id', ProyectController.obtenerPelicula);
+router.post('/peliculas', ProyectController.crearPelicula);
+router.put('/peliculas/:id', ProyectController.actualizarPelicula);
+router.delete('/peliculas/:id', ProyectController.eliminarPelicula);
 
 module.exports = router;
 
