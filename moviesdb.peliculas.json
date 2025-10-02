@@ -1,0 +1,60 @@
+[{
+  "_id": {
+    "$oid": "68de989e6fd309620d1019c9"
+  },
+  "titulo": "Spiderman",
+  "director": "Tom holland",
+  "año": 2010,
+  "genero": "Ciencia ficcion",
+  "calificacion": 9.9,
+  "descripcion": "Peter parker es Spiderman",
+  "creado_en": {
+    "$date": "2025-10-02T15:22:06.744Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68de99716feb0b0dcd3898ca"
+  },
+  "titulo": "Superman",
+  "director": "Tom holland",
+  "año": 2025,
+  "genero": "Comedia",
+  "calificacion": 9,
+  "descripcion": "Una pelicula de superman",
+  "creado_en": {
+    "$date": "2025-10-02T15:25:37.846Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68de9da1f05b8099a7203656"
+  },
+  "titulo": "Marvel 2",
+  "director": "prueba 2",
+  "año": 2022,
+  "genero": "Comedia",
+  "calificacion": 9.9,
+  "descripcion": "Una pelicula de marvel",
+  "creado_en": {
+    "$date": "2025-10-02T15:43:29.694Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68de9dd6f05b8099a7203659"
+  },
+  "titulo": "Miles Morales Spiderman",
+  "director": "Daniel Rivas Agredo",
+  "año": 2022,
+  "genero": "ficcion",
+  "calificacion": 9.9,
+  "descripcion": "Una pelicula de miles morales como Spiderman",
+  "creado_en": {
+    "$date": "2025-10-02T15:44:22.337Z"
+  },
+  "__v": 0
+}]
